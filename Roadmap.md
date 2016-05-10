@@ -1,9 +1,9 @@
 # The HOF Roadmap
 
 ## Goals
-* **Make HOF easier to use**: where appropriate, offer a structured means of avoiding the need to copy over boilerplate code. Update documentation and examples to ease HOF uptake and increase knowledge share.
+* **Make HOF easier to use**: where appropriate, offer a structured means of avoiding the need to copy over boilerplate code. Update documentation and examples to help with the learning curve and increase knowledge share.
 
-* **Provide a full feature** set: Within the scope of *forms*, increase the number of features HOF can satisfy based on demand and use-case.
+* **Provide a full feature set**: Within the scope of *forms*, increase the number of features HOF can satisfy based on demand and use-case.
 
 * **Play well with others**: meet regularly with HOF stakeholders to continually finesse the proposed future of HOF and reach consensus on unresolved issues.
 
@@ -26,7 +26,7 @@
 * Can forks be sub-form/wizards?
 
 ### Frontend toolkit
-* Remove gov uk sass and install as dependency
+* Remove gov uk sass and install as package.json dependency
 
 ### Upgrade to ES6 
 * Upgrade all HOF modules to use ES6
@@ -43,3 +43,6 @@
 * Mention Istanbul coverage for new HOF components and meet a level of cover for existing modules
 * Using npm version
 * Tagging build
+
+### Present
+* Talk to other government departments about HOF
